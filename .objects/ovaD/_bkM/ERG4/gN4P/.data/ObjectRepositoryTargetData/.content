@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="m34wCgKE4EqFZhgl7LXPkQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="makemytrip.com/flights" CVScreenId="59a4a5a9-a68f-44df-97c0-a8553e8311e9" CvElementArea="248, 656, 66, 64" CvType="Button" DesignTimeRectangle="250, 659, 392, 60" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='revampedSearchSuggestionMain' tag='DIV' /&gt;" Guid="797873e6-8885-444e-8b3d-e7c1724bccd2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Flight Booking, Cheap Flights , Air Ticket Booking at Lowest Airfare | MakeMyTrip' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9aaff5285e8cb83b7f2fc7673aa034e2.png" xmlns="">0b_u04EWS-Uy00fQKWf2leQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

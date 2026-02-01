@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome MakeMyTrip",
+  "Type": "Screen",
+  "Id": "KfGA9JPKnUmscLWupTFO9A",
+  "Reference": "pcxI9RBvNU6uCNUImjQp-A/KfGA9JPKnUmscLWupTFO9A",
+  "ParentRef": "pcxI9RBvNU6uCNUImjQp-A/_bkM1cJ6TkSvLAwSaF2tUA",
+  "Created": "2026-01-31T16:17:11.5845818Z",
+  "Updated": "2026-01-31T16:17:11.5845818Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

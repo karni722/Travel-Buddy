@@ -1,0 +1,6 @@
+{
+  "Name": "Travel Buddy",
+  "ProjectType": "Process",
+  "Description": "A Buddy Which help to find the flight ",
+  "MainFile": "Main.xaml"
+}

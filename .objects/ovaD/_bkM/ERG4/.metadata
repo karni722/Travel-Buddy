@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome MakeMyTrip - #1 Travel Website 50% OFF",
+  "Type": "Screen",
+  "Id": "ERG4YshCdEaRq0dqoY42TA",
+  "Reference": "pcxI9RBvNU6uCNUImjQp-A/ERG4YshCdEaRq0dqoY42TA",
+  "ParentRef": "pcxI9RBvNU6uCNUImjQp-A/_bkM1cJ6TkSvLAwSaF2tUA",
+  "Created": "2026-01-31T13:36:49.4339079Z",
+  "Updated": "2026-01-31T13:36:49.4339079Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
